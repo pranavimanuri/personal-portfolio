@@ -345,12 +345,12 @@ function App() {
           <div className="project-card">
             <span className="project-number">01 / AWARD WINNER</span>
             <div className="project-visual project-one">
-              <span>UnivSelect <b>AI</b></span>
+              <span>UniSelect <b>AI</b></span>
               <small>SMART GLOBAL ADMISSIONS</small>
             </div>
             <div className="project-info">
               <span className="project-award">✦ 1ST PRIZE · GLOBAL MINDS SUMMIT</span>
-              <h3>UnivSelect AI</h3>
+              <h3>UniSelect AI</h3>
               <p>
                 An AI-powered admissions evaluation prototype
                 designed to support fairer international student
@@ -362,9 +362,9 @@ function App() {
                 <span>API Integration</span>
                 <span>AI Prompting</span>
               </div>
-              <a href="https://github.com/pranavimanuri"
+              <a href="https://github.com/pranavimanuri/uni-select-ai"
                 target="_blank" rel="noreferrer" className="project-link">
-                View GitHub ↗
+                View Project ↗
               </a>
             </div>
           </div>
@@ -682,7 +682,7 @@ function App() {
           </p>
 
           <a
-            href="mailto:your-email@example.com"
+            href="mailto:saipranavimanuri@gmail.com"
             className="contact-email"
           >
             Get in touch ↗
