@@ -586,7 +586,7 @@ function App() {
             <div>
               <h3>B.Tech – Computer Science and Engineering</h3>
               <p>Sreenidhi University</p>
-              <span className="education-detail">CGPA: 9.17 · Through First Year</span>
+              <span className="education-detail">CGPA: 9.17</span>
             </div>
           </div>
 
@@ -595,7 +595,7 @@ function App() {
             <div>
               <h3>Intermediate</h3>
               <p>Sri Chaitanya Junior College</p>
-              <span className="education-detail">90% · 900/1000</span>
+              <span className="education-detail">90%</span>
             </div>
           </div>
 
@@ -714,7 +714,7 @@ function App() {
 
       {/* FOOTER */}
       <footer className="footer">
-        <a href="#home" className="footer-logo">SP.</a>
+        <a href="#home" className="footer-logo">Sai Pranavi Manuri</a>
 
         <p>Designed & built with curiosity by Pranavi.</p>
 
